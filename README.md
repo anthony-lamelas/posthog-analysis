@@ -1,6 +1,6 @@
 # PostHog Engineer Impact Dashboard
 
-Ranks PostHog engineers over a 90-day window (2026-04-12 to 2026-07-11) using a 5-pillar
+Ranks PostHog engineers over a 90-day window (2026-04-12 to 2026-07-11) using a 4-pillar
 model built from merged PR data: Code Importance (CI), Ownership/Autonomy (AO), Review
 Impact (RI), and Tech Debt reduction (TD).
 
