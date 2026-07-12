@@ -1,0 +1,1441 @@
+{
+  "generatedFor": "PostHog/posthog",
+  "window": {
+    "start": "2026-04-12",
+    "end": "2026-07-11",
+    "days": 90
+  },
+  "weights": {
+    "CI": 0.29,
+    "AO": 0.29,
+    "RI": 0.24,
+    "TD": 0.18
+  },
+  "tiers": {
+    "core3x": [
+      "posthog/hogql",
+      "posthog/clickhouse",
+      "posthog/api",
+      "posthog/models",
+      "rust",
+      "ee"
+    ],
+    "product15x": [
+      "products",
+      "frontend/src",
+      "posthog",
+      "services",
+      "nodejs"
+    ],
+    "peripheral03x": [
+      "docs",
+      "tests",
+      "stories",
+      "migrations",
+      "config/locks"
+    ]
+  },
+  "totals": {
+    "mergedPRs": 10760,
+    "humanAuthoredPRs": 10095,
+    "botPRs": 665,
+    "engineersRanked": 144
+  },
+  "top": [
+    {
+      "login": "pauldambra",
+      "score": 97.9,
+      "pillars": {
+        "CI": 99.3,
+        "AO": 99.3,
+        "RI": 93,
+        "TD": 100
+      },
+      "subPct": {
+        "OWN": 99.3,
+        "AUTO": 99.3
+      },
+      "rank": {
+        "CI": 2,
+        "OWN": 2,
+        "AUTO": 2,
+        "RI": 11,
+        "TD": 1
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 28.8,
+        "AO": 28.8,
+        "RI": 22.3,
+        "TD": 18
+      },
+      "stats": {
+        "authored": 647,
+        "reviewsGiven": 258,
+        "ciWeighted": 3950,
+        "tier3PRs": 110,
+        "autonomySig": 360,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [
+          {
+            "area": "API",
+            "share": 9,
+            "count": 65
+          }
+        ],
+        "reviewedAuthors": 54,
+        "reviewedCritPRs": 147,
+        "riRaw": 1388,
+        "tdRaw": 886,
+        "maintCount": 176,
+        "netRemoved": 6871
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 59445,
+            "url": "https://github.com/PostHog/posthog/pull/59445",
+            "title": "feat(api): reject non-identifier operationIds in OpenAPI lint hook",
+            "crit": 1.79,
+            "areas": [],
+            "add": 0,
+            "del": 0
+          },
+          {
+            "n": 54239,
+            "url": "https://github.com/PostHog/posthog/pull/54239",
+            "title": "fix: add 30-day timestamp filter to session property value queries",
+            "crit": 5.25,
+            "areas": [
+              "Data models"
+            ],
+            "add": 2,
+            "del": 0
+          },
+          {
+            "n": 58811,
+            "url": "https://github.com/PostHog/posthog/pull/58811",
+            "title": "fix(data-warehouse): redirect legacy /data-management/data-warehouse",
+            "crit": 2.63,
+            "areas": [],
+            "add": 1,
+            "del": 0
+          }
+        ],
+        "ri": [
+          {
+            "n": 54915,
+            "url": "https://github.com/PostHog/posthog/pull/54915",
+            "title": "fix(mypy): down and to the right (part 3)",
+            "crit": 6.83,
+            "author": "mariusandra"
+          },
+          {
+            "n": 54862,
+            "url": "https://github.com/PostHog/posthog/pull/54862",
+            "title": "fix(mypy): working on the railroad (part 2!)",
+            "crit": 6.63,
+            "author": "mariusandra"
+          },
+          {
+            "n": 55488,
+            "url": "https://github.com/PostHog/posthog/pull/55488",
+            "title": "feat(replay): tier monthly video export limit by plan (10/15/25)",
+            "crit": 6.28,
+            "author": "posthog"
+          }
+        ],
+        "td": [
+          {
+            "n": 54960,
+            "url": "https://github.com/PostHog/posthog/pull/54960",
+            "title": "chore(llma): add missing $ prefixed event properties to taxonomy",
+            "net": -635
+          },
+          {
+            "n": 54643,
+            "url": "https://github.com/PostHog/posthog/pull/54643",
+            "title": "chore: migrate from posthog-js/react to @posthog/react",
+            "net": -43
+          }
+        ]
+      }
+    },
+    {
+      "login": "webjunkie",
+      "score": 96.5,
+      "pillars": {
+        "CI": 98.6,
+        "AO": 98.3,
+        "RI": 89.5,
+        "TD": 99.3
+      },
+      "subPct": {
+        "OWN": 98.6,
+        "AUTO": 97.9
+      },
+      "rank": {
+        "CI": 3,
+        "OWN": 3,
+        "AUTO": 4,
+        "RI": 16,
+        "TD": 2
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 28.6,
+        "AO": 28.5,
+        "RI": 21.5,
+        "TD": 17.9
+      },
+      "stats": {
+        "authored": 288,
+        "reviewsGiven": 263,
+        "ciWeighted": 2266,
+        "tier3PRs": 58,
+        "autonomySig": 149,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [
+          {
+            "area": "Data models",
+            "share": 6,
+            "count": 30
+          }
+        ],
+        "reviewedAuthors": 46,
+        "reviewedCritPRs": 93,
+        "riRaw": 1085,
+        "tdRaw": 883,
+        "maintCount": 118,
+        "netRemoved": 4703
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 60852,
+            "url": "https://github.com/PostHog/posthog/pull/60852",
+            "title": "chore(devex): set team-posthog-ai as tasks product owner",
+            "crit": 3.06,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          },
+          {
+            "n": 56259,
+            "url": "https://github.com/PostHog/posthog/pull/56259",
+            "title": "fix(visual-review): raise pixel diff threshold to reduce noise during beta",
+            "crit": 2.63,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          },
+          {
+            "n": 60955,
+            "url": "https://github.com/PostHog/posthog/pull/60955",
+            "title": "fix(logs): import emit_signal from signals facade",
+            "crit": 2.63,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          }
+        ],
+        "ri": [
+          {
+            "n": 54205,
+            "url": "https://github.com/PostHog/posthog/pull/54205",
+            "title": "chore: add prometheus timing histogram for property value endpoints",
+            "crit": 6.76,
+            "author": "pauldambra"
+          },
+          {
+            "n": 54286,
+            "url": "https://github.com/PostHog/posthog/pull/54286",
+            "title": "feat: ms teams",
+            "crit": 6.37,
+            "author": "veryayskiy"
+          },
+          {
+            "n": 56322,
+            "url": "https://github.com/PostHog/posthog/pull/56322",
+            "title": "fix(visual-review): replace giant spinner empty state with hog",
+            "crit": 3.17,
+            "author": "pauldambra"
+          }
+        ],
+        "td": [
+          {
+            "n": 55434,
+            "url": "https://github.com/PostHog/posthog/pull/55434",
+            "title": "chore(devex): clarify mypy guidance in AGENTS.md",
+            "net": 1
+          },
+          {
+            "n": 55368,
+            "url": "https://github.com/PostHog/posthog/pull/55368",
+            "title": "chore(devex): upgrade ty to 0.0.29 and enforce zero errors",
+            "net": 1711
+          }
+        ]
+      }
+    },
+    {
+      "login": "Gilbert09",
+      "score": 96.2,
+      "pillars": {
+        "CI": 100,
+        "AO": 92.3,
+        "RI": 95.8,
+        "TD": 96.5
+      },
+      "subPct": {
+        "OWN": 84.6,
+        "AUTO": 100
+      },
+      "rank": {
+        "CI": 1,
+        "OWN": 23,
+        "AUTO": 1,
+        "RI": 7,
+        "TD": 6
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 29,
+        "AO": 26.8,
+        "RI": 23,
+        "TD": 17.4
+      },
+      "stats": {
+        "authored": 1093,
+        "reviewsGiven": 266,
+        "ciWeighted": 8185,
+        "tier3PRs": 22,
+        "autonomySig": 781,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 42,
+        "reviewedCritPRs": 199,
+        "riRaw": 1891,
+        "tdRaw": 412,
+        "maintCount": 52,
+        "netRemoved": 2308
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 65608,
+            "url": "https://github.com/PostHog/posthog/pull/65608",
+            "title": "fix(postgres): scope statement_timeout to view-detection probes in _get_table",
+            "crit": 1.79,
+            "areas": [],
+            "add": 0,
+            "del": 0
+          },
+          {
+            "n": 61120,
+            "url": "https://github.com/PostHog/posthog/pull/61120",
+            "title": "feat(data-warehouse): release WorkOS source",
+            "crit": 6.13,
+            "areas": [],
+            "add": 0,
+            "del": 1
+          },
+          {
+            "n": 56687,
+            "url": "https://github.com/PostHog/posthog/pull/56687",
+            "title": "fix(data-warehouse): Fix typing",
+            "crit": 5.25,
+            "areas": [],
+            "add": 1,
+            "del": 0
+          }
+        ],
+        "ri": [
+          {
+            "n": 53427,
+            "url": "https://github.com/PostHog/posthog/pull/53427",
+            "title": "feat(data-warehouse): allow users to specify custom primary key for schema syncs",
+            "crit": 6.96,
+            "author": "MarconLP"
+          },
+          {
+            "n": 55276,
+            "url": "https://github.com/PostHog/posthog/pull/55276",
+            "title": "fix(data-warehouse): revert statement_timeout via libpq options",
+            "crit": 6.75,
+            "author": "MarconLP"
+          },
+          {
+            "n": 55061,
+            "url": "https://github.com/PostHog/posthog/pull/55061",
+            "title": "fix(mypy): remove mypy-baseline.txt (final part)",
+            "crit": 6.49,
+            "author": "mariusandra"
+          }
+        ],
+        "td": [
+          {
+            "n": 54759,
+            "url": "https://github.com/PostHog/posthog/pull/54759",
+            "title": "chore(data-warehouse): Added schema snapshotting on job creation",
+            "net": -46
+          },
+          {
+            "n": 54744,
+            "url": "https://github.com/PostHog/posthog/pull/54744",
+            "title": "chore(data-warehouse): Use the V3 pipeline version for jobs going through the new pipeline",
+            "net": -43
+          }
+        ]
+      }
+    },
+    {
+      "login": "skoob13",
+      "score": 95,
+      "pillars": {
+        "CI": 96.5,
+        "AO": 96.2,
+        "RI": 94.4,
+        "TD": 90.9
+      },
+      "subPct": {
+        "OWN": 95.1,
+        "AUTO": 97.2
+      },
+      "rank": {
+        "CI": 6,
+        "OWN": 8,
+        "AUTO": 5,
+        "RI": 9,
+        "TD": 14
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 28,
+        "AO": 27.9,
+        "RI": 22.7,
+        "TD": 16.4
+      },
+      "stats": {
+        "authored": 210,
+        "reviewsGiven": 239,
+        "ciWeighted": 1515,
+        "tier3PRs": 58,
+        "autonomySig": 110,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [
+          {
+            "area": "Enterprise (ee)",
+            "share": 11,
+            "count": 53
+          }
+        ],
+        "reviewedAuthors": 39,
+        "reviewedCritPRs": 170,
+        "riRaw": 1483,
+        "tdRaw": 262,
+        "maintCount": 41,
+        "netRemoved": 12072
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 65020,
+            "url": "https://github.com/PostHog/posthog/pull/65020",
+            "title": "feat(phai): auto-route repository for sandbox conversations",
+            "crit": 1,
+            "areas": [],
+            "add": 0,
+            "del": 0
+          },
+          {
+            "n": 69288,
+            "url": "https://github.com/PostHog/posthog/pull/69288",
+            "title": "fix(phai): tag Max insight query executions as posthog_ai source",
+            "crit": 5.25,
+            "areas": [
+              "Enterprise (ee)"
+            ],
+            "add": 2,
+            "del": 0
+          },
+          {
+            "n": 53296,
+            "url": "https://github.com/PostHog/posthog/pull/53296",
+            "title": "fix(mcp): exclude tools from billing",
+            "crit": 6.57,
+            "areas": [
+              "Enterprise (ee)"
+            ],
+            "add": 3,
+            "del": 0
+          }
+        ],
+        "ri": [
+          {
+            "n": 56018,
+            "url": "https://github.com/PostHog/posthog/pull/56018",
+            "title": "feat(sdk-doctor): expose health check as MCP tool with agent skill",
+            "crit": 6.21,
+            "author": "slshults"
+          },
+          {
+            "n": 54021,
+            "url": "https://github.com/PostHog/posthog/pull/54021",
+            "title": "feat(mcp): add basic conversations MCP tools",
+            "crit": 5.82,
+            "author": "VojtechBartos"
+          },
+          {
+            "n": 51757,
+            "url": "https://github.com/PostHog/posthog/pull/51757",
+            "title": "feat(mcp): add  session replays MCP tools",
+            "crit": 5.67,
+            "author": "VojtechBartos"
+          }
+        ],
+        "td": [
+          {
+            "n": 55253,
+            "url": "https://github.com/PostHog/posthog/pull/55253",
+            "title": "chore(skills): refine skill guidance and distribution docs",
+            "net": -19
+          },
+          {
+            "n": 56218,
+            "url": "https://github.com/PostHog/posthog/pull/56218",
+            "title": "refactor(mcp): collapse client-info resolution into a single method",
+            "net": -154
+          }
+        ]
+      }
+    },
+    {
+      "login": "rafaeelaudibert",
+      "score": 92.8,
+      "pillars": {
+        "CI": 93,
+        "AO": 88.1,
+        "RI": 95.1,
+        "TD": 97.2
+      },
+      "subPct": {
+        "OWN": 80.4,
+        "AUTO": 95.8
+      },
+      "rank": {
+        "CI": 11,
+        "OWN": 29,
+        "AUTO": 7,
+        "RI": 8,
+        "TD": 5
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 27,
+        "AO": 25.5,
+        "RI": 22.8,
+        "TD": 17.5
+      },
+      "stats": {
+        "authored": 136,
+        "reviewsGiven": 246,
+        "ciWeighted": 1079,
+        "tier3PRs": 34,
+        "autonomySig": 99,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 49,
+        "reviewedCritPRs": 172,
+        "riRaw": 1503,
+        "tdRaw": 432,
+        "maintCount": 61,
+        "netRemoved": 11658
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 63859,
+            "url": "https://github.com/PostHog/posthog/pull/63859",
+            "title": "chore: remove squeak.mp3 audio file",
+            "crit": 1.25,
+            "areas": [],
+            "add": 0,
+            "del": 0
+          },
+          {
+            "n": 63854,
+            "url": "https://github.com/PostHog/posthog/pull/63854",
+            "title": "chore(feature-flags): remove empty flags_read_through_cache file",
+            "crit": 3.75,
+            "areas": [
+              "Rust services (flags/capture)"
+            ],
+            "add": 0,
+            "del": 0
+          },
+          {
+            "n": 65868,
+            "url": "https://github.com/PostHog/posthog/pull/65868",
+            "title": "chore(agentic-provisioning): update categories, fallback description, and pricing copy",
+            "crit": 6.13,
+            "areas": [
+              "Enterprise (ee)"
+            ],
+            "add": 3,
+            "del": 3
+          }
+        ],
+        "ri": [
+          {
+            "n": 55040,
+            "url": "https://github.com/PostHog/posthog/pull/55040",
+            "title": "fix(mypy): reduce mypy-baseline (part 8)",
+            "crit": 5.97,
+            "author": "mariusandra"
+          },
+          {
+            "n": 53493,
+            "url": "https://github.com/PostHog/posthog/pull/53493",
+            "title": "feat: make agentic provisioning multi-tenant with ProvisioningPartner model",
+            "crit": 5.64,
+            "author": "MattBro"
+          },
+          {
+            "n": 55073,
+            "url": "https://github.com/PostHog/posthog/pull/55073",
+            "title": "feat(onboarding): add invited-user welcome dialog",
+            "crit": 5.31,
+            "author": "fercgomes"
+          }
+        ],
+        "td": [
+          {
+            "n": 54340,
+            "url": "https://github.com/PostHog/posthog/pull/54340",
+            "title": "refactor: Ship new dropdown variant for new insights",
+            "net": 23
+          },
+          {
+            "n": 53646,
+            "url": "https://github.com/PostHog/posthog/pull/53646",
+            "title": "refactor: Consolidate billing and project notices into unified projectNoticeLogic",
+            "net": 32
+          }
+        ]
+      }
+    },
+    {
+      "login": "andrewm4894",
+      "score": 91.5,
+      "pillars": {
+        "CI": 97.9,
+        "AO": 87.8,
+        "RI": 92.3,
+        "TD": 85.3
+      },
+      "subPct": {
+        "OWN": 76.9,
+        "AUTO": 98.6
+      },
+      "rank": {
+        "CI": 4,
+        "OWN": 34,
+        "AUTO": 3,
+        "RI": 12,
+        "TD": 22
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 28.4,
+        "AO": 25.5,
+        "RI": 22.2,
+        "TD": 15.4
+      },
+      "stats": {
+        "authored": 330,
+        "reviewsGiven": 238,
+        "ciWeighted": 1957,
+        "tier3PRs": 25,
+        "autonomySig": 161,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 39,
+        "reviewedCritPRs": 148,
+        "riRaw": 1350,
+        "tdRaw": 186,
+        "maintCount": 63,
+        "netRemoved": 5985
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 60769,
+            "url": "https://github.com/PostHog/posthog/pull/60769",
+            "title": "chore(ai): nudge anomaly investigation agent on natural variance",
+            "crit": 6.75,
+            "areas": [],
+            "add": 4,
+            "del": 0
+          },
+          {
+            "n": 57622,
+            "url": "https://github.com/PostHog/posthog/pull/57622",
+            "title": "chore(alerts): bump investigation agent to sonnet 4.6",
+            "crit": 3.75,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          },
+          {
+            "n": 64937,
+            "url": "https://github.com/PostHog/posthog/pull/64937",
+            "title": "feat(inbox): link task id to its run on scout signal card",
+            "crit": 1.88,
+            "areas": [],
+            "add": 1,
+            "del": 0
+          }
+        ],
+        "ri": [
+          {
+            "n": 54952,
+            "url": "https://github.com/PostHog/posthog/pull/54952",
+            "title": "feat(signals): attach trigger user's session_id to session summary AI traces",
+            "crit": 7.19,
+            "author": "posthog"
+          },
+          {
+            "n": 55117,
+            "url": "https://github.com/PostHog/posthog/pull/55117",
+            "title": "feat(subscriptions): attach chart images to AI summary prompt",
+            "crit": 6.06,
+            "author": "pauldambra"
+          },
+          {
+            "n": 54906,
+            "url": "https://github.com/PostHog/posthog/pull/54906",
+            "title": "feat(llma): add created-by filter to prompts list page",
+            "crit": 5.53,
+            "author": "pauldambra"
+          }
+        ],
+        "td": [
+          {
+            "n": 55449,
+            "url": "https://github.com/PostHog/posthog/pull/55449",
+            "title": "chore(llma): improve skills-store skill with bridge template and spec guidance",
+            "net": -47
+          },
+          {
+            "n": 55251,
+            "url": "https://github.com/PostHog/posthog/pull/55251",
+            "title": "chore(llma): make update-ai-costs workflow recover from stale PRs",
+            "net": -10
+          }
+        ]
+      }
+    },
+    {
+      "login": "haacked",
+      "score": 89.3,
+      "pillars": {
+        "CI": 87.4,
+        "AO": 90.6,
+        "RI": 90.2,
+        "TD": 89.5
+      },
+      "subPct": {
+        "OWN": 93.7,
+        "AUTO": 87.4
+      },
+      "rank": {
+        "CI": 19,
+        "OWN": 10,
+        "AUTO": 18,
+        "RI": 15,
+        "TD": 16
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 25.3,
+        "AO": 26.3,
+        "RI": 21.6,
+        "TD": 16.1
+      },
+      "stats": {
+        "authored": 108,
+        "reviewsGiven": 145,
+        "ciWeighted": 838,
+        "tier3PRs": 50,
+        "autonomySig": 73,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 41,
+        "reviewedCritPRs": 114,
+        "riRaw": 1105,
+        "tdRaw": 258,
+        "maintCount": 36,
+        "netRemoved": 2783
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 63326,
+            "url": "https://github.com/PostHog/posthog/pull/63326",
+            "title": "chore(cohorts): remove unused cohort-email-lookup-clickhouse flag",
+            "crit": 2.63,
+            "areas": [],
+            "add": 0,
+            "del": 1
+          },
+          {
+            "n": 63869,
+            "url": "https://github.com/PostHog/posthog/pull/63869",
+            "title": "chore(mcp): suppress intentional cross-team unscoped in seed script",
+            "crit": 2.04,
+            "areas": [],
+            "add": 1,
+            "del": 0
+          },
+          {
+            "n": 65933,
+            "url": "https://github.com/PostHog/posthog/pull/65933",
+            "title": "fix(ingestion): add turbo to the IngestionLane type",
+            "crit": 3.06,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          }
+        ],
+        "ri": [
+          {
+            "n": 52408,
+            "url": "https://github.com/PostHog/posthog/pull/52408",
+            "title": "feat(models): add fail-closed TeamScopedManager for tenant isolation",
+            "crit": 7.55,
+            "author": "webjunkie"
+          },
+          {
+            "n": 55149,
+            "url": "https://github.com/PostHog/posthog/pull/55149",
+            "title": "feat(flags): add test_evaluation endpoint",
+            "crit": 7.46,
+            "author": "gustavohstrassburger"
+          },
+          {
+            "n": 56976,
+            "url": "https://github.com/PostHog/posthog/pull/56976",
+            "title": "chore(rbac): replace deprecated ADVANCED_PERMISSIONS",
+            "crit": 6.84,
+            "author": "a-lider"
+          }
+        ],
+        "td": [
+          {
+            "n": 54378,
+            "url": "https://github.com/PostHog/posthog/pull/54378",
+            "title": "chore(rust): upgrade crates to latest patch and minor versions",
+            "net": -1
+          },
+          {
+            "n": 55604,
+            "url": "https://github.com/PostHog/posthog/pull/55604",
+            "title": "chore(flags): tag auto-rollback ClickHouse queries for cost attribution",
+            "net": -13
+          }
+        ]
+      }
+    },
+    {
+      "login": "sampennington",
+      "score": 88.6,
+      "pillars": {
+        "CI": 97.2,
+        "AO": 79.7,
+        "RI": 83.9,
+        "TD": 95.8
+      },
+      "subPct": {
+        "OWN": 73.4,
+        "AUTO": 86
+      },
+      "rank": {
+        "CI": 5,
+        "OWN": 39,
+        "AUTO": 21,
+        "RI": 24,
+        "TD": 7
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 28.2,
+        "AO": 23.1,
+        "RI": 20.1,
+        "TD": 17.2
+      },
+      "stats": {
+        "authored": 377,
+        "reviewsGiven": 165,
+        "ciWeighted": 1764,
+        "tier3PRs": 18,
+        "autonomySig": 72,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 35,
+        "reviewedCritPRs": 90,
+        "riRaw": 804,
+        "tdRaw": 387,
+        "maintCount": 93,
+        "netRemoved": 6649
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 56794,
+            "url": "https://github.com/PostHog/posthog/pull/56794",
+            "title": "chore(insights): tag dashboard, insight, and saved-insights queries",
+            "crit": 5.12,
+            "areas": [
+              "API"
+            ],
+            "add": 4,
+            "del": 2
+          },
+          {
+            "n": 66282,
+            "url": "https://github.com/PostHog/posthog/pull/66282",
+            "title": "fix(streaming): release DB connections before starting SSE streams",
+            "crit": 6.19,
+            "areas": [
+              "Enterprise (ee)"
+            ],
+            "add": 12,
+            "del": 3
+          },
+          {
+            "n": 62691,
+            "url": "https://github.com/PostHog/posthog/pull/62691",
+            "title": "chore(mcp_analytics): change product owner to product analytics team",
+            "crit": 1.88,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          }
+        ],
+        "ri": [
+          {
+            "n": 57325,
+            "url": "https://github.com/PostHog/posthog/pull/57325",
+            "title": "perf(insights): index InsightViewed on (insight_id, last_viewed_at DESC)",
+            "crit": 4.99,
+            "author": "pauldambra"
+          },
+          {
+            "n": 53721,
+            "url": "https://github.com/PostHog/posthog/pull/53721",
+            "title": "feat(insights): AI auto naming for group queries",
+            "crit": 4.89,
+            "author": "gesh"
+          },
+          {
+            "n": 53709,
+            "url": "https://github.com/PostHog/posthog/pull/53709",
+            "title": "feat(insights): AI auto naming for events queries",
+            "crit": 4.89,
+            "author": "gesh"
+          }
+        ],
+        "td": [
+          {
+            "n": 54185,
+            "url": "https://github.com/PostHog/posthog/pull/54185",
+            "title": "fix(insights): refactor insight type switch + restore filters",
+            "net": -376
+          },
+          {
+            "n": 54160,
+            "url": "https://github.com/PostHog/posthog/pull/54160",
+            "title": "chore(insights): add trends click handler for hog-charts",
+            "net": -280
+          }
+        ]
+      }
+    },
+    {
+      "login": "lricoy",
+      "score": 88.6,
+      "pillars": {
+        "CI": 90.9,
+        "AO": 93.4,
+        "RI": 88.8,
+        "TD": 76.9
+      },
+      "subPct": {
+        "OWN": 92.3,
+        "AUTO": 94.4
+      },
+      "rank": {
+        "CI": 14,
+        "OWN": 12,
+        "AUTO": 9,
+        "RI": 17,
+        "TD": 34
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 26.4,
+        "AO": 27.1,
+        "RI": 21.3,
+        "TD": 13.8
+      },
+      "stats": {
+        "authored": 161,
+        "reviewsGiven": 158,
+        "ciWeighted": 959,
+        "tier3PRs": 28,
+        "autonomySig": 85,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 31,
+        "reviewedCritPRs": 127,
+        "riRaw": 990,
+        "tdRaw": 106,
+        "maintCount": 21,
+        "netRemoved": 2837
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 58282,
+            "url": "https://github.com/PostHog/posthog/pull/58282",
+            "title": "chore(web-analytics): log team_ids before pre-aggregation insert",
+            "crit": 2.63,
+            "areas": [],
+            "add": 1,
+            "del": 0
+          },
+          {
+            "n": 63634,
+            "url": "https://github.com/PostHog/posthog/pull/63634",
+            "title": "chore(exporter): log export_format on export_asset.starting",
+            "crit": 1.88,
+            "areas": [],
+            "add": 1,
+            "del": 0
+          },
+          {
+            "n": 54929,
+            "url": "https://github.com/PostHog/posthog/pull/54929",
+            "title": "fix(web-analytics): missing dependency in LiveAnimatedTable useLayoutEffect",
+            "crit": 2.63,
+            "areas": [],
+            "add": 1,
+            "del": 1
+          }
+        ],
+        "ri": [
+          {
+            "n": 56591,
+            "url": "https://github.com/PostHog/posthog/pull/56591",
+            "title": "feat(customer-analytics): Create MCP tools for usage metrics",
+            "crit": 6.43,
+            "author": "arthurdedeus"
+          },
+          {
+            "n": 52785,
+            "url": "https://github.com/PostHog/posthog/pull/52785",
+            "title": "feat(web-analytics): Add Web Analytics Digest Email Job",
+            "crit": 6.35,
+            "author": "jordanm-posthog"
+          },
+          {
+            "n": 54560,
+            "url": "https://github.com/PostHog/posthog/pull/54560",
+            "title": "fix(surveys): use property access in survey queries",
+            "crit": 6.03,
+            "author": "lucasheriques"
+          }
+        ],
+        "td": [
+          {
+            "n": 54567,
+            "url": "https://github.com/PostHog/posthog/pull/54567",
+            "title": "chore(web-analytics): remove unused PATH_SCROLL_BOUNCE_QUERY",
+            "net": 1136
+          },
+          {
+            "n": 55169,
+            "url": "https://github.com/PostHog/posthog/pull/55169",
+            "title": "chore(web-analytics): bump pre-aggregated job memory limit from 100GB to 140GB",
+            "net": 0
+          }
+        ]
+      }
+    },
+    {
+      "login": "eli-r-ph",
+      "score": 88.4,
+      "pillars": {
+        "CI": 92.3,
+        "AO": 93.7,
+        "RI": 82.5,
+        "TD": 81.1
+      },
+      "subPct": {
+        "OWN": 97.9,
+        "AUTO": 89.5
+      },
+      "rank": {
+        "CI": 12,
+        "OWN": 4,
+        "AUTO": 16,
+        "RI": 26,
+        "TD": 28
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 26.8,
+        "AO": 27.2,
+        "RI": 19.8,
+        "TD": 14.6
+      },
+      "stats": {
+        "authored": 86,
+        "reviewsGiven": 109,
+        "ciWeighted": 997,
+        "tier3PRs": 80,
+        "autonomySig": 76,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [
+          {
+            "area": "Rust services (flags/capture)",
+            "share": 16,
+            "count": 71
+          }
+        ],
+        "reviewedAuthors": 14,
+        "reviewedCritPRs": 91,
+        "riRaw": 762,
+        "tdRaw": 153,
+        "maintCount": 13,
+        "netRemoved": 1079
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 56077,
+            "url": "https://github.com/PostHog/posthog/pull/56077",
+            "title": "feat(capture): scope lifecycle::Manager capture metrics by deployment",
+            "crit": 5.25,
+            "areas": [
+              "Rust services (flags/capture)"
+            ],
+            "add": 6,
+            "del": 1
+          },
+          {
+            "n": 60188,
+            "url": "https://github.com/PostHog/posthog/pull/60188",
+            "title": "feat(capture): handle additive changes to event.options in v1",
+            "crit": 5.25,
+            "areas": [
+              "Rust services (flags/capture)"
+            ],
+            "add": 9,
+            "del": 3
+          },
+          {
+            "n": 64098,
+            "url": "https://github.com/PostHog/posthog/pull/64098",
+            "title": "feat(capture-v1): add processing duration histogram",
+            "crit": 5.25,
+            "areas": [
+              "Rust services (flags/capture)"
+            ],
+            "add": 16,
+            "del": 3
+          }
+        ],
+        "ri": [
+          {
+            "n": 55158,
+            "url": "https://github.com/PostHog/posthog/pull/55158",
+            "title": "feat(personhog-writer): add pg writer service",
+            "crit": 6.78,
+            "author": "z0br0wn"
+          },
+          {
+            "n": 57038,
+            "url": "https://github.com/PostHog/posthog/pull/57038",
+            "title": "chore(django): all groups/gtm reads through personhog client",
+            "crit": 6.23,
+            "author": "nickbest-ph"
+          },
+          {
+            "n": 55011,
+            "url": "https://github.com/PostHog/posthog/pull/55011",
+            "title": "chore(rust): emit DWARF line tables in release for profiling",
+            "crit": 6.13,
+            "author": "cat-ph"
+          }
+        ],
+        "td": [
+          {
+            "n": 57577,
+            "url": "https://github.com/PostHog/posthog/pull/57577",
+            "title": "feat(propdefs): factor out quick_cache counters, enable in-app, misc. cleanups",
+            "net": -90
+          },
+          {
+            "n": 58202,
+            "url": "https://github.com/PostHog/posthog/pull/58202",
+            "title": "chore(capture): couple of v1 produce metric tweaks",
+            "net": -70
+          }
+        ]
+      }
+    },
+    {
+      "login": "nickbest-ph",
+      "score": 88.2,
+      "pillars": {
+        "CI": 88.1,
+        "AO": 92.3,
+        "RI": 76.2,
+        "TD": 97.9
+      },
+      "subPct": {
+        "OWN": 96.5,
+        "AUTO": 88.1
+      },
+      "rank": {
+        "CI": 18,
+        "OWN": 6,
+        "AUTO": 18,
+        "RI": 35,
+        "TD": 4
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 25.5,
+        "AO": 26.8,
+        "RI": 18.3,
+        "TD": 17.6
+      },
+      "stats": {
+        "authored": 90,
+        "reviewsGiven": 93,
+        "ciWeighted": 910,
+        "tier3PRs": 69,
+        "autonomySig": 73,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [],
+        "reviewedAuthors": 9,
+        "reviewedCritPRs": 81,
+        "riRaw": 624,
+        "tdRaw": 447,
+        "maintCount": 47,
+        "netRemoved": 8604
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 56075,
+            "url": "https://github.com/PostHog/posthog/pull/56075",
+            "title": "chore(personhog): enables zstd on BE clients",
+            "crit": 5.25,
+            "areas": [
+              "Rust services (flags/capture)"
+            ],
+            "add": 2,
+            "del": 0
+          },
+          {
+            "n": 60484,
+            "url": "https://github.com/PostHog/posthog/pull/60484",
+            "title": "chore(django): reduce person fetch batch limit to 250",
+            "crit": 5.25,
+            "areas": [
+              "Data models"
+            ],
+            "add": 1,
+            "del": 1
+          },
+          {
+            "n": 60367,
+            "url": "https://github.com/PostHog/posthog/pull/60367",
+            "title": "feat(personhog): add caller tag to property-defs-rs",
+            "crit": 5.25,
+            "areas": [
+              "Rust services (flags/capture)"
+            ],
+            "add": 4,
+            "del": 0
+          }
+        ],
+        "ri": [
+          {
+            "n": 55158,
+            "url": "https://github.com/PostHog/posthog/pull/55158",
+            "title": "feat(personhog-writer): add pg writer service",
+            "crit": 6.78,
+            "author": "z0br0wn"
+          },
+          {
+            "n": 55398,
+            "url": "https://github.com/PostHog/posthog/pull/55398",
+            "title": "feat(personhog-leader): read from pg on cache miss",
+            "crit": 5.76,
+            "author": "z0br0wn"
+          },
+          {
+            "n": 59302,
+            "url": "https://github.com/PostHog/posthog/pull/59302",
+            "title": "feat(batch-import-worker): user-supplied endpoint URL SSRF checks on Rust side",
+            "crit": 5.5,
+            "author": "eli-r-ph"
+          }
+        ],
+        "td": [
+          {
+            "n": 56242,
+            "url": "https://github.com/PostHog/posthog/pull/56242",
+            "title": "chore(AGENTS): tell agents not to add person ORM call",
+            "net": -1
+          },
+          {
+            "n": 56075,
+            "url": "https://github.com/PostHog/posthog/pull/56075",
+            "title": "chore(personhog): enables zstd on BE clients",
+            "net": -2
+          }
+        ]
+      }
+    },
+    {
+      "login": "robbie-c",
+      "score": 87.4,
+      "pillars": {
+        "CI": 95.8,
+        "AO": 96.5,
+        "RI": 60.8,
+        "TD": 94.4
+      },
+      "subPct": {
+        "OWN": 100,
+        "AUTO": 93
+      },
+      "rank": {
+        "CI": 7,
+        "OWN": 1,
+        "AUTO": 11,
+        "RI": 57,
+        "TD": 9
+      },
+      "totalEngineers": 144,
+      "contributions": {
+        "CI": 27.8,
+        "AO": 28,
+        "RI": 14.6,
+        "TD": 17
+      },
+      "stats": {
+        "authored": 151,
+        "reviewsGiven": 50,
+        "ciWeighted": 1199,
+        "tier3PRs": 76,
+        "autonomySig": 83,
+        "autonomyCleanPct": 100,
+        "ownedAreas": [
+          {
+            "area": "HogQL / query engine",
+            "share": 19,
+            "count": 58
+          }
+        ],
+        "reviewedAuthors": 22,
+        "reviewedCritPRs": 42,
+        "riRaw": 372,
+        "tdRaw": 341,
+        "maintCount": 53,
+        "netRemoved": 27957
+      },
+      "evidence": {
+        "ci": [
+          {
+            "n": 63090,
+            "url": "https://github.com/PostHog/posthog/pull/63090",
+            "title": "feat(query): tag query endpoint and hogql executor spans with team_id",
+            "crit": 5.69,
+            "areas": [
+              "API",
+              "HogQL / query engine"
+            ],
+            "add": 2,
+            "del": 0
+          },
+          {
+            "n": 58667,
+            "url": "https://github.com/PostHog/posthog/pull/58667",
+            "title": "fix(workflows): scope replay_blocked_run validation to incident window",
+            "crit": 5.25,
+            "areas": [
+              "API"
+            ],
+            "add": 2,
+            "del": 1
+          },
+          {
+            "n": 60414,
+            "url": "https://github.com/PostHog/posthog/pull/60414",
+            "title": "chore(hogql): tune parse_*_seconds histogram buckets for sub-ms parses",
+            "crit": 5.25,
+            "areas": [
+              "HogQL / query engine"
+            ],
+            "add": 6,
+            "del": 0
+          }
+        ],
+        "ri": [
+          {
+            "n": 50936,
+            "url": "https://github.com/PostHog/posthog/pull/50936",
+            "title": "feat(metrics): Metrics capture and ingestion scaffolding",
+            "crit": 7.35,
+            "author": "benjackwhite"
+          },
+          {
+            "n": 58762,
+            "url": "https://github.com/PostHog/posthog/pull/58762",
+            "title": "feat(clickhouse): enable clickhouse analyzer for all teams ",
+            "crit": 6.5,
+            "author": "rorylshanks"
+          },
+          {
+            "n": 55005,
+            "url": "https://github.com/PostHog/posthog/pull/55005",
+            "title": "feat(marketing-analytics): lazy-computed conversion goal attribution",
+            "crit": 6.07,
+            "author": "jabahamondes"
+          }
+        ],
+        "td": [
+          {
+            "n": 54442,
+            "url": "https://github.com/PostHog/posthog/pull/54442",
+            "title": "chore: auto-detect Secretive SSH agent for commit signing",
+            "net": -22
+          },
+          {
+            "n": 55215,
+            "url": "https://github.com/PostHog/posthog/pull/55215",
+            "title": "chore: broaden macOS launchd agent detection in signing hook",
+            "net": -14
+          }
+        ]
+      }
+    }
+  ]
+}
