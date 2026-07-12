@@ -6,8 +6,10 @@ Impact (RI), and Tech Debt reduction (TD).
 
 ## View the result
 
-Open [`dashboard.html`](dashboard.html) directly in a browser — it's a single self-contained
-file with the scored data inlined, no server or build step required.
+**[Live dashboard →](https://anthony-lamelas.github.io/posthog-analysis/dashboard.html)**
+
+`dashboard.html` is a single self-contained file with the scored data inlined — no server or
+build step required, so it's also viewable by opening it directly in a browser.
 
 `preview.html` is the same dashboard wrapped in a full `<html>` document, used for local
 preview tooling.
